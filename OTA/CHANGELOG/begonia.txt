@@ -1,4 +1,13 @@
 AxionOS v2.9 - EOL
+Build Date : 30/11/2026
+- Ported to kernel v4.19
+- Better Ram Management
+- Battery Backup should be improved
+- Codec2 should be fine now (playing higher res videos plays fine no playback issues)
+- Offline charging fixed
+- Fixed Screen Flickering when HDR + Mutli overlays enabled(freeform)
+- Many More Misc Changes
+
 Build Date : 22/10/2026
 - Imported Stock MiuiCamera
 - Fixed VoWifi / Vilte 
