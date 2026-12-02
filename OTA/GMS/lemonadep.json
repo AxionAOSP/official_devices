@@ -1,12 +1,12 @@
 {
     "response": [
         {
-            "datetime": 1795473641,
-            "filename": "axion-2.9-NOESIS-20261123-OFFICIAL-CORE-lemonadep.zip",
-            "id": "479ccefd8f2fe5d081f22065301ec110",
+            "datetime": 1796235093,
+            "filename": "axion-2.9-NOESIS-20261202-OFFICIAL-CORE-lemonadep.zip",
+            "id": "88de7cf778711531a60b90ad961fdff3",
             "romtype": "OFFICIAL",
-            "size": 2470965679,
-            "url": "https://cdn.axionos.org/lemonadep/axion-2.9-NOESIS-20261123-OFFICIAL-CORE-lemonadep.zip",
+            "size": 2471462580,
+            "url": "https://cdn.axionos.org/lemonadep/axion-2.9-NOESIS-20261202-OFFICIAL-CORE-lemonadep.zip",
             "version": "2.9"
         }
     ]
