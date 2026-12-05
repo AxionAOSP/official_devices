@@ -1,3 +1,16 @@
+AxionOS 2.9 [Hotfix]
+Build Date - 5/12/2026
+=====================
+- Tachikoma Shipped
+- 64bit ROM
+- Included Dolby Lunaris
+- Signed Builds
+- Incoming Call Fixed
+- DT2W Fixed
+- thermal_core Fixed
+- BT Audio Fixed
+
+
 AxionOS 2.9
 Build Date - 02/11/2026
 ================
@@ -8,3 +21,4 @@ Build Date - 02/11/2026
 - Signed Builds
 - NFC Fixed
 - FOD Fixed
+
