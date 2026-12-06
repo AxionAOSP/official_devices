@@ -49,12 +49,10 @@
 | **Realme C25/S/N50A** | `even` |
 | **Realme GT Neo 2** | `bitra` |
 | **Realme GT Neo 3T** | `spartan` |
-| **Redmi 9** | `lancelot` |
 | **Redmi K20 Pro / Mi 9T Pro** | `raphael` |
 | **Redmi Note 7/7s** | `lavender` |
 | **Redmi Note 7 Pro** | `violet` |
 | **Redmi Note 8 Pro** | `begonia` |
-| **Redmi Note 9** | `merlinx` |
 | **Redmi Note 10 Pro / Pro Max** | `sweet` |
 | **Redmi Note 12 Pro / Plus / Discovery 5G** | `rubyx` |
 | **Redmi Note 13 Pro 5G / Poco X6 5G** | `garnet` |
@@ -88,7 +86,6 @@
 - **[Amritorock](https://github.com/Amritorock)** (Realme 5 series (`r5x`), Redmi Note 7/7s (`lavender`))
 - **[𝙴𝙻𝙾𝙷𝙸𝙼](https://github.com/elohim-etz)** (Realme 6/7/Narzo Unified (`RM6785`))
 - **[Bijoy](https://github.com/bijoyv9)** (Realme GT Neo 2 (`bitra`), Realme GT Neo 3T (`spartan`))
-- **[doissM](https://github.com/mk7x7)** (Redmi 9 (`lancelot`), Redmi Note 9 (`merlinx`))
 - **[Joker-V2](https://github.com/Joker-V2)** (Redmi Note 7 Pro (`violet`))
 - **[therealmharc](https://github.com/therealmharc)** (Redmi Note 10 Pro / Pro Max (`sweet`))
 - **[Casanova.](https://github.com/rajdeep-3305)** (Redmi Note 12 Pro / Plus / Discovery 5G (`rubyx`))

@@ -46,12 +46,10 @@ AXION_OFFICIAL_DEVICES := \
     even \
     bitra \
     spartan \
-    lancelot \
     raphael \
     lavender \
     violet \
     begonia \
-    merlinx \
     sweet \
     rubyx \
     garnet \
@@ -113,12 +111,10 @@ AXION_OFFICIAL_MAINTAINERS_RM6785 := 𝙴𝙻𝙾𝙷𝙸𝙼
 AXION_OFFICIAL_MAINTAINERS_even := Heliactyl
 AXION_OFFICIAL_MAINTAINERS_bitra := Bijoy
 AXION_OFFICIAL_MAINTAINERS_spartan := Bijoy
-AXION_OFFICIAL_MAINTAINERS_lancelot := doissM
 AXION_OFFICIAL_MAINTAINERS_raphael := Muhammad_Al-Arabi
 AXION_OFFICIAL_MAINTAINERS_lavender := Amrito_Karmokar
 AXION_OFFICIAL_MAINTAINERS_violet := Joker-V2
 AXION_OFFICIAL_MAINTAINERS_begonia := Sai_Krishna
-AXION_OFFICIAL_MAINTAINERS_merlinx := doissM
 AXION_OFFICIAL_MAINTAINERS_sweet := therealmharc
 AXION_OFFICIAL_MAINTAINERS_rubyx := Casanova.
 AXION_OFFICIAL_MAINTAINERS_garnet := ZetyaWyn
