@@ -50,7 +50,6 @@
 | **Realme GT Neo 2** | `bitra` |
 | **Realme GT Neo 3T** | `spartan` |
 | **Redmi K20 Pro / Mi 9T Pro** | `raphael` |
-| **Redmi Note 7/7s** | `lavender` |
 | **Redmi Note 7 Pro** | `violet` |
 | **Redmi Note 8 Pro** | `begonia` |
 | **Redmi Note 10 Pro / Pro Max** | `sweet` |
@@ -83,7 +82,7 @@
 - **[RiteshSahany](https://github.com/RiteshSahany)** (POCO M2 Pro / Redmi Note 9S / 9 Pro / 9 Pro Max / 10 Lite (`miatoll`))
 - **[Debayan Kar](https://github.com/kardebayan)** (ASUS ZenFone Max Pro M2 (`X01BD`), POCO X3 / POCO X3 NFC (`surya`))
 - **[Saikrishna](https://github.com/Saikrishna1504)** (POCO X6 Pro 5G (`duchamp`), Redmi Note 8 Pro (`begonia`))
-- **[Amritorock](https://github.com/Amritorock)** (Realme 5 series (`r5x`), Redmi Note 7/7s (`lavender`))
+- **[Amritorock](https://github.com/Amritorock)** (Realme 5 series (`r5x`))
 - **[𝙴𝙻𝙾𝙷𝙸𝙼](https://github.com/elohim-etz)** (Realme 6/7/Narzo Unified (`RM6785`))
 - **[Bijoy](https://github.com/bijoyv9)** (Realme GT Neo 2 (`bitra`), Realme GT Neo 3T (`spartan`))
 - **[Joker-V2](https://github.com/Joker-V2)** (Redmi Note 7 Pro (`violet`))

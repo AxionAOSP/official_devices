@@ -1307,7 +1307,7 @@
       "codename": "lavender",
       "name": "Redmi Note 7/7s",
       "brand": "xiaomi",
-      "status": "active",
+      "status": "inactive",
       "maintainer_ids": [
         "Amrito_Karmokar"
       ],

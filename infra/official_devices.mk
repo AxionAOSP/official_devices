@@ -47,7 +47,6 @@ AXION_OFFICIAL_DEVICES := \
     bitra \
     spartan \
     raphael \
-    lavender \
     violet \
     begonia \
     sweet \
@@ -112,7 +111,6 @@ AXION_OFFICIAL_MAINTAINERS_even := Heliactyl
 AXION_OFFICIAL_MAINTAINERS_bitra := Bijoy
 AXION_OFFICIAL_MAINTAINERS_spartan := Bijoy
 AXION_OFFICIAL_MAINTAINERS_raphael := Muhammad_Al-Arabi
-AXION_OFFICIAL_MAINTAINERS_lavender := Amrito_Karmokar
 AXION_OFFICIAL_MAINTAINERS_violet := Joker-V2
 AXION_OFFICIAL_MAINTAINERS_begonia := Sai_Krishna
 AXION_OFFICIAL_MAINTAINERS_sweet := therealmharc
