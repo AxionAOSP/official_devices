@@ -59,7 +59,6 @@
 | **Xiaomi Pad 5** | `nabu` |
 | **Xiaomi Pad 6** | `pipa` |
 | **Xiaomi Pad 7/POCO Pad X1** | `uke` |
-| **Samsung Galaxy A52s 5G** | `a52sxq` |
 | **TECNO POVA 4 Pro** | `LG8n` |
 | **TECNO POVA 5** | `LH7n` |
 | **Itel RS4** | `S666LN` |
@@ -73,7 +72,7 @@
 - **[Byben](https://github.com/heybyben)** (Motorola G34/45 5G (`fogos`))
 - **[hiroshi. (Superuser)](https://github.com/joshuah345)** (Nothing Phone (2) (`Pong`))
 - **[Itachi](https://github.com/manidweep)** (Oneplus 8 (`instantnoodle`), Oneplus 8 Pro (`instantnoodlep`), Oneplus 8T (`kebab`), Oneplus 9R (`lemonades`))
-- **[Genoxci](https://github.com/genoxci-dev)** (Oneplus 13R (`giulia`), Oneplus Ace 5 (`giuliac`), Samsung Galaxy A52s 5G (`a52sxq`))
+- **[Genoxci](https://github.com/genoxci-dev)** (Oneplus 13R (`giulia`), Oneplus Ace 5 (`giuliac`))
 - **[Paul](https://github.com/paulblazer15)** (Oneplus 15R (`macan`), Oneplus Ace 6T (`macanc`))
 - **[Sreeshankar K](https://github.com/sreeshankark)** (Oneplus Nord (`avicii`))
 - **[Yaseakun](https://github.com/skenakun)** (POCO F3/Mi 11X/K40 (`alioth`))
