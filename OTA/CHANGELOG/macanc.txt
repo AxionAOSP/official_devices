@@ -1,4 +1,31 @@
 AxionOS v2.9
+Build Date: 2026/12/17
+
+Changelog:
+Synced with latest AxionOS source changes
+Synced with the latest LOS device and kernel tree changes.
+Upstreamed kernel drivers and modules
+Added OnePlus Gallery with the AI editor and Private Safe
+Added ViPER4AndroidFX
+Added the OnePlus IR remote app
+Added Plus Key support
+Added OnePlus camera and gallery icon overlays
+Added RichTap vibration support
+Dolby: Fixed switching dolby profiles and equalizers, along with some minor tunings
+Dolby: Polish M3E UI redesign
+Improved refresh rate switching
+Improved color mode calibration
+Calibrated HDR boost and brightness ramps
+Fixed every touch polling rate options
+Fixed Wi-Fi suspend issue that caused reboots ( credit vavti )
+Fixed battery health information
+Configured secure NFC
+Use stock signal strength thresholds
+Use stock charger cool down policies
+Enabled the pedometer and fusion light sensors
+Minor fixes and improvements
+
+AxionOS v2.9
 Build Date: 2026/11/23
 
 Changelog:
