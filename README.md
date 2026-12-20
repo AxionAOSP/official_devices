@@ -129,11 +129,20 @@ If validation passes, run the same command without `--dry-run`. The script updat
 - `api/maintainers.json`
 - `README.md`
 
+To transfer an existing device to another maintainer (omit `--maintainer-name` and `--github` for an existing maintainer; pass `--status active` to reactivate a dropped device):
+
+```bash
+python3 infra/maintainer_onboarding.py --transfer \
+  --codename example \
+  --maintainer-id ExistingMaintainer
+```
+
 Important fields:
 
+- `--transfer`: reassign an existing `--codename` to `--maintainer-id` (and any `--co-maintainer-id`) while preserving unspecified metadata.
 - `--maintainer-id`: exact `AXION_MAINTAINER` value used by builds. This cannot contain whitespace.
-- `--maintainer-name`: public display name.
-- `--github`: GitHub username or profile URL.
+- `--maintainer-name`: public display name (required only for new maintainers).
+- `--github`: GitHub username or profile URL (required only for new maintainers).
 - `--device`: device display name and codename in `Device Name (codename)` format.
 - `--co-maintainer-id`: repeat for additional existing maintainer IDs.
 - `--unofficial`: show the device on the website without enabling official build detection.

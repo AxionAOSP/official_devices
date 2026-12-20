@@ -381,3 +381,170 @@ def test_generate_invalid_subcommand(temp_repo, monkeypatch):
     with pytest.raises(SystemExit) as excinfo:
         generate.main()
     assert excinfo.value.code == 1
+
+
+def test_transfer_to_existing_maintainer_preserves_metadata_and_regenerates(temp_repo, monkeypatch, capsys):
+    registry = read_json(temp_repo / "infra" / "device_registry.json")
+    for device in registry["devices"]:
+        if device["codename"] == "alpha":
+            device["support_group"] = "https://t.me/alpha_group"
+            device["image_url"] = "https://example.com/alpha.png"
+    write_json(temp_repo / "infra" / "device_registry.json", registry)
+
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "maintainer_onboarding.py",
+            "--transfer",
+            "--codename",
+            "alpha",
+            "--maintainer-id",
+            "bob",
+        ],
+    )
+
+    assert maintainer_onboarding.main() == 0
+
+    output = capsys.readouterr().out
+    assert "transferred: alpha / Google Pixel 9 Pro (existing maintainer)" in output
+    assert "maintainers=bob" in output
+    assert "previous_maintainers=alice" in output
+
+    updated = read_json(temp_repo / "infra" / "device_registry.json")
+    alpha = next(device for device in updated["devices"] if device["codename"] == "alpha")
+    assert alpha["maintainers"] == ["bob"]
+    assert alpha["support_group"] == "https://t.me/alpha_group"
+    assert alpha["image_url"] == "https://example.com/alpha.png"
+    assert "AXION_OFFICIAL_MAINTAINERS_alpha := bob" in (
+        temp_repo / "infra" / "official_devices.mk"
+    ).read_text(encoding="utf-8")
+
+
+def test_transfer_to_new_maintainer_and_reactivate_inactive_device(temp_repo, monkeypatch):
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "maintainer_onboarding.py",
+            "--transfer",
+            "--codename",
+            "old",
+            "--maintainer-id",
+            "carol",
+            "--maintainer-name",
+            "Carol",
+            "--github",
+            "https://github.com/carol-dev",
+            "--co-maintainer-id",
+            "alice",
+            "--status",
+            "active",
+            "--support-group",
+            "https://t.me/oneplus6",
+        ],
+    )
+
+    assert maintainer_onboarding.main() == 0
+
+    registry = read_json(temp_repo / "infra" / "device_registry.json")
+    assert any(m["id"] == "carol" and m["github_username"] == "carol-dev" for m in registry["maintainers"])
+    old = next(device for device in registry["devices"] if device["codename"] == "old")
+    assert old == {
+        "codename": "old",
+        "name": "OnePlus 6",
+        "maintainers": ["carol", "alice"],
+        "support_group": "https://t.me/oneplus6",
+    }
+    assert "old" in (temp_repo / "OTA" / "axion.devices").read_text(encoding="utf-8").splitlines()
+
+
+def test_transfer_dry_run_does_not_write(temp_repo, monkeypatch, capsys):
+    before_registry = (temp_repo / "infra" / "device_registry.json").read_text(encoding="utf-8")
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "maintainer_onboarding.py",
+            "--transfer",
+            "--codename",
+            "alpha",
+            "--maintainer-id",
+            "bob",
+            "--dry-run",
+        ],
+    )
+
+    assert maintainer_onboarding.main() == 0
+    output = capsys.readouterr().out
+    assert "validated: alpha / Google Pixel 9 Pro (existing maintainer)" in output
+    assert "previous_maintainers=alice" in output
+    assert (temp_repo / "infra" / "device_registry.json").read_text(encoding="utf-8") == before_registry
+
+
+def test_transfer_rejects_missing_or_wrong_case_codename(temp_repo, monkeypatch, capsys):
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "maintainer_onboarding.py",
+            "--transfer",
+            "--codename",
+            "ALPHA",
+            "--maintainer-id",
+            "bob",
+        ],
+    )
+    assert maintainer_onboarding.main() == 1
+    assert "did you mean alpha" in capsys.readouterr().err
+
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "maintainer_onboarding.py",
+            "--transfer",
+            "--codename",
+            "unknown_dev",
+            "--maintainer-id",
+            "bob",
+        ],
+    )
+    assert maintainer_onboarding.main() == 1
+    assert "device unknown_dev not found" in capsys.readouterr().err
+
+
+def test_transfer_requires_profile_for_new_maintainer(temp_repo, monkeypatch, capsys):
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "maintainer_onboarding.py",
+            "--transfer",
+            "--codename",
+            "alpha",
+            "--maintainer-id",
+            "carol",
+        ],
+    )
+    assert maintainer_onboarding.main() == 1
+    assert "maintainer-name is required" in capsys.readouterr().err
+
+
+def test_transfer_rejects_mismatched_existing_maintainer_metadata(temp_repo, monkeypatch, capsys):
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "maintainer_onboarding.py",
+            "--transfer",
+            "--codename",
+            "alpha",
+            "--maintainer-id",
+            "bob",
+            "--github",
+            "wrong-user",
+        ],
+    )
+    assert maintainer_onboarding.main() == 1
+    assert "already uses GitHub bob-dev" in capsys.readouterr().err

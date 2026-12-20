@@ -23,6 +23,14 @@ python3 infra/maintainer_onboarding.py \
   --image-url https://example.com/device.png
 ```
 
+Transfer an existing device to another maintainer (omit `--maintainer-name` and `--github` if the maintainer is already in the registry; pass `--status active` to reactivate an inactive device):
+
+```bash
+python3 infra/maintainer_onboarding.py --transfer \
+  --codename example \
+  --maintainer-id ExistingMaintainer
+```
+
 Use `--dry-run` to validate without writing. The script rejects whitespace in maintainer IDs, mismatched existing maintainer data, duplicate codenames, invalid GitHub usernames, and unknown co-maintainers. Generated official-device outputs are sorted automatically by brand, device name, and codename. Default `active`, official, and website-visible fields are omitted from the registry to keep the source of truth compact.
 
 After hand-editing the registry, run:
