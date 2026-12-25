@@ -446,9 +446,9 @@
       "codename": "Tetris",
       "name": "Nothing CMF Phone 1",
       "brand": "nothing",
-      "status": "inactive",
+      "status": "active",
       "maintainer_ids": [
-        "Ashwani"
+        "Amrito_Karmokar"
       ],
       "support_group": "https://t.me/axion_tetris",
       "images": {

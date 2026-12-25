@@ -17,6 +17,7 @@ AXION_OFFICIAL_DEVICES := \
     mustang \
     felix \
     fogos \
+    Tetris \
     Pong \
     Pacman \
     PacmanPro \
@@ -80,6 +81,7 @@ AXION_OFFICIAL_MAINTAINERS_blazer := EliteDarkKaiser
 AXION_OFFICIAL_MAINTAINERS_mustang := EliteDarkKaiser
 AXION_OFFICIAL_MAINTAINERS_felix := rmp
 AXION_OFFICIAL_MAINTAINERS_fogos := Byben
+AXION_OFFICIAL_MAINTAINERS_Tetris := Amrito_Karmokar
 AXION_OFFICIAL_MAINTAINERS_Pong := hiroshi._(Superuser)
 AXION_OFFICIAL_MAINTAINERS_Pacman := Shravan
 AXION_OFFICIAL_MAINTAINERS_PacmanPro := Shravan
