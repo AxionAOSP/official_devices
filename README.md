@@ -76,7 +76,7 @@
 - **[Genoxci](https://github.com/genoxci-dev)** (Oneplus 13R (`giulia`), Oneplus Ace 5 (`giuliac`))
 - **[Paul](https://github.com/paulblazer15)** (Oneplus 15R (`macan`), Oneplus Ace 6T (`macanc`))
 - **[Sreeshankar K](https://github.com/sreeshankark)** (Oneplus Nord (`avicii`))
-- **[Yaseakun](https://github.com/skenakun)** (POCO F3/Mi 11X/K40 (`alioth`))
+- **[Skenakun12](https://github.com/skenakun)** (POCO F3/Mi 11X/K40 (`alioth`))
 - **[SENX|センクス](https://github.com/SenseiiX)** (POCO F4/K40S (`munch`), POCO X7 Pro 5G (`rodin`))
 - **[Zarathos_Ghost_Rider](https://github.com/Zarathos30)** (POCO F7 (`onyx`))
 - **[RiteshSahany](https://github.com/RiteshSahany)** (POCO M2 Pro / Redmi Note 9S / 9 Pro / 9 Pro Max / 10 Lite (`miatoll`))
