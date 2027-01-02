@@ -1,13 +1,13 @@
 {
     "response": [
         {
-            "datetime": 1793851703,
-            "filename": "axion-2.9-NOESIS-20261105-OFFICIAL-GMS-avicii.zip",
-            "id": "6cc5584619d30a0c2f4bb63312ea4ac0",
+            "datetime": 1798900039,
+            "filename": "axion-2.10-MERAKI-20270102-OFFICIAL-GMS-avicii.zip",
+            "id": "a5ef9a30f88cf8cc8d3d9041f75c802c",
             "romtype": "OFFICIAL",
-            "size": 2239716654,
-            "url": "https://cdn.axionos.org/avicii/axion-2.9-NOESIS-20261105-OFFICIAL-GMS-avicii.zip",
-            "version": "2.9"
+            "size": 2253538732,
+            "url": "https://cdn.axionos.org/avicii/axion-2.10-MERAKI-20270102-OFFICIAL-GMS-avicii.zip",
+            "version": "2.10"
         }
     ]
 }
