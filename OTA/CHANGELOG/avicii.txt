@@ -1,3 +1,10 @@
+Axion OS v2.10
+Build Date: 02/01/2027
+- Enable support for Mifare tags
+- Disable IEEE80211AX support
+- Disable Wi-Fi RTT feature
+- Allow surfaceflinger to use the big cluster
+
 AxionOS v2.9
 Build Date: 05/11/2026
 - Sync with latest Axion OS source
