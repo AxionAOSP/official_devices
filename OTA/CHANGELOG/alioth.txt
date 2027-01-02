@@ -1,4 +1,49 @@
 AxionOS v2.9
+Build Date : 02/01/2027
+- audio: Enable noise suppression for voice recognition
+- wifi: Enable Dual-STA concurrency overlays
+- carrierconfig: Add Airtel India with VoLTE and Wi-Fi calling on
+- overlay: set HQ mode as default for device webcam
+- CarrierConfigOverlay: Enable VoWiFi for 1&1 (26223)
+- sepolicy: Solve vendor_hal_perf_default denials
+- Add the qca6390 firmware symlinks
+- sepolicy: Address no fingerprint denials
+- Bind mount Wifi Aware feature permissions.
+- parts: Implement True Tone display mode
+- parts: Implement Sunlight display mode
+- overlay: Support Low Power Standby
+- audio: Attach the Dolby volume listeners
+- overlay: Decouple interactive state from display
+- Added Thermal Profiles Quick Settings tile
+- Enabled Audio/Video offload playback and added audio.offload.min.duration.secs property
+- Set hardware codecs as preferred for thumbnail generation
+- Declared CBR for AVC & VP8 encoders and low latency for OMX decoders
+- Declared 1080p 60fps performance points for secure decoders
+- Updated C2 VP8 encoder bitrate limit to 100Mbps
+- Increased concurrent instances for c2.qti.vp9.decoder
+- Increased Video Quality BPP tuning parameter value
+- Disabled default framerate limit for games
+- Fixed VPP tunings permissions
+- Enabled Wi-Fi Calling by default for Jio
+- Refined, consolidated, and addressed denials for mdm_helper / vendor_mdm_helper policies
+- Labeled mdm partitions as efs_boot_device and granted read access for mdm_helper
+- Labeled ks service (/vendor/bin/ks) and granted execution rights to mdm_helpe
+- Labeled and granted mdm_helper access to /dev/mhi_.* pipes and wakelocks
+- Rewrote MSADP policies
+- Set systemui/server dex profiles to performance
+- Support layer type classification
+- sepolicy: Address some diag AVC denials
+- dolby: app: Restore the enabled state after losing effect control
+- dolby: Start the effect service when enabling from the QS tile
+- dolby: Improve some designs and animations
+- dolby: Update Lunaris Dolby
+- alioth-miuicamera: Bypass EIS for alioth front normal video and add gralloc
+- alioth-miuicamera: Import some blobs from V816.0.5.0.TKHMIXM
+- alioth: Ship camera config in tree
+- Revert "alioth: camera: Use randomly generated config"
+- alioth: Patch audio blobs to depend on libtinyxml2-v34.so
+
+AxionOS v2.9
 Build Date : 09/10/2026
 - Upstream kernel to lates qcom_sm8250
 
