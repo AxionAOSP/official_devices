@@ -1,3 +1,11 @@
+AxionOS v2.10
+Build Date : 02/01/2027
+- Fixed Netflix crashes
+- Fixed AutoBrightness
+- Improved MiuiCamera Picture quality
+- Fixed Fpc fingerprint related issues
+- idk u figure out remaining
+
 AxionOS v2.9
 Build Date : 28/11/2026
 - Fixed Netflix L1 

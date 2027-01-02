@@ -1,13 +1,13 @@
 {
     "response": [
         {
-            "datetime": 1795856732,
-            "filename": "axion-2.9-NOESIS-20261128-OFFICIAL-GMS-duchamp.zip",
-            "id": "35e201ce766597b805fc8e1ea37fa509",
+            "datetime": 1798859608,
+            "filename": "axion-2.10-MERAKI-20270102-OFFICIAL-GMS-duchamp.zip",
+            "id": "2cd257d5c90be11f485d3bc91bcd1956",
             "romtype": "OFFICIAL",
-            "size": 3020124304,
-            "url": "https://cdn.axionos.org/duchamp/axion-2.9-NOESIS-20261128-OFFICIAL-GMS-duchamp.zip",
-            "version": "2.9"
+            "size": 3040276155,
+            "url": "https://cdn.axionos.org/duchamp/axion-2.10-MERAKI-20270102-OFFICIAL-GMS-duchamp.zip",
+            "version": "2.10"
         }
     ]
 }
